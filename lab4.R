@@ -23,5 +23,7 @@ ggplot(mtcars, aes(x =as.factor(cyl),y=mpg, fill=as.factor(cyl)))+
   theme_minimal()+
   theme(legend.position ="none")
 
+  
+
 
   
